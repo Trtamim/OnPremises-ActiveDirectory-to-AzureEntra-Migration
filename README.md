@@ -249,6 +249,17 @@ Get-ADGroupMember "Finance-Team" | Select-Object Name
 
 *PowerShell confirming all three groups have the correct members assigned.*
 
+After verifying via PowerShell, the Active Directory Users and Computers 
+console was used to visually confirm the groups and users were correctly 
+placed inside their respective department OUs. This provides a clear 
+visual representation of the complete Active Directory structure.
+
+![Step 8b - Groups Visible in AD](screenshots/08_Groups_Created_in_visual_mode.png)
+
+*Active Directory Users and Computers showing HR-Department OU with 
+HR-Team security group and all three HR users visible — confirming 
+the complete department structure.*
+
 ---
 
 ## Phase 2.5 — Enforcing Security with Group Policy
@@ -364,6 +375,17 @@ Connect-MgGraph -TenantId "your-tenant-id" `
 ![Step 14 - Entra Connect Downloaded and Installed](screenshots/14_ADConnect_Installed.png)
 
 *AzureADConnect.msi downloaded successfully in the VM browser ready for installation.*
+
+With the Microsoft 365 Business Basic trial activated, a dedicated 
+work tenant was created giving full Global Administrator access. 
+This tenant — CorpLab — became the target destination for all 
+migrated identities from the on-premises Active Directory.
+
+![Step 14b - M365 Admin Center](screenshots/14b_M365_Admin_Center.png)
+
+*Microsoft 365 Admin Center showing the CorpLab tenant successfully 
+created with Global Administrator access — ready to receive synced 
+identities from Entra Connect.*
 
 ---
 
