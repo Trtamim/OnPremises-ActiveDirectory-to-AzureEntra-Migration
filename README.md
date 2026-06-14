@@ -429,7 +429,8 @@ The Entra Connect wizard displayed the success message:
 
 This confirmed that Entra Connect was fully configured and the first synchronization had started running in the background.
 
-![Step 18 - Entra Connect Configuration Complete](screenshots/18_Entra_Connect_Complete.png.png)
+![Step 18 - Entra Connect Configuration Complete](screenshots/18_Entra_Connect_successfully_Completed.png
+)
 
 *Entra Connect showing "Configuration complete" with confirmation that synchronization has been initiated.*
 
