@@ -50,7 +50,7 @@ Every great migration starts with solid infrastructure. Before anything could be
 
 The first thing we did was create a dedicated **Resource Group** in Microsoft Azure called `AD-Migration-Lab`. Think of this as a folder in the cloud that holds everything related to our project — the virtual machine, the network, the storage disk, and the IP address. Keeping everything in one Resource Group makes it easy to manage, monitor costs, and clean up when finished.
 
-![Step 1 - Resource Group Created](screenshots/01_Resource_Group_Created.png)
+![Step 1 - Resource Group Created](screenshots/01_Resource_Group_Created.png.png)
 
 *The resource group AD-Migration-Lab was created in the West Europe region, keeping the infrastructure close to Germany for low latency.*
 
@@ -64,7 +64,7 @@ We chose the **Standard B2s** size (2 vCPUs, 4GB RAM) — powerful enough to run
 
 When Azure creates a VM it automatically creates several supporting resources: a Network Interface Card, a Public IP address, a Network Security Group (firewall), a Virtual Network, and an OS Disk. All of these were created automatically and grouped neatly in our resource group.
 
-![Step 2 - VM DC01 Created](screenshots/02_VM_DC01_Created.png)
+![Step 2 - VM DC01 Created](screenshots/02_VM_DC01_Created.png.png)
 
 *The VM DC01 running Windows Server 2025 Datacenter deployed successfully in West Europe Zone 1.*
 
@@ -214,7 +214,7 @@ The verification command at the end confirmed all 9 users were created and enabl
 | Finance | Emma Wagner | ewagner |
 | Finance | Klaus Mueller | kmueller |
 
-![Step 7 - Users Created via PowerShell](screenshots/07_Users_Created_PowerShell.png)
+![Step 7 - Users Created via PowerShell](screenshots/07_Users_Created_PowerShell.png.png)
 
 *PowerShell output confirming all 9 users created and enabled, visible alongside Active Directory Users and Computers.*
 
@@ -429,7 +429,7 @@ The Entra Connect wizard displayed the success message:
 
 This confirmed that Entra Connect was fully configured and the first synchronization had started running in the background.
 
-![Step 18 - Entra Connect Configuration Complete](screenshots/18_Entra_Connect_Complete.png)
+![Step 18 - Entra Connect Configuration Complete](screenshots/18_Entra_Connect_Complete.png.png)
 
 *Entra Connect showing "Configuration complete" with confirmation that synchronization has been initiated.*
 
