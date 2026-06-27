@@ -565,7 +565,7 @@ The Conditional Access page was explored to understand how policies can be creat
 
 ## Related Projects
 
-- SharePoint Online Intranet with Teams Integration *(Coming Soon)*
+- [SharePoint Online Intranet & Power Automate Workflows](https://github.com/Trtamim/SharePoint-Intranet-PowerAutomate)
 
 ---
 
